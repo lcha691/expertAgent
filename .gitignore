@@ -1,0 +1,7 @@
+    # # Example: Ignore a folder named 'temp'
+    # temp/
+    
+    # # Example: Ignore a folder named 'build'
+    # build/
+
+    poke_env_copy/
